@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-28T07:20:54.012219+00:00",
+  "last_updated": "2026-11-29T06:53:06.464475+00:00",
   "curated": {
     "total": 1210,
-    "alive": 550
+    "alive": 551
   },
   "full": {
-    "total": 53014,
-    "alive": 30167
+    "total": 53186,
+    "alive": 30332
   },
   "sources": {
     "total": 210,
