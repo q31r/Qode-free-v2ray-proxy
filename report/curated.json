@@ -1,7 +1,7 @@
 {
   "label": "curated",
-  "timestamp": "2026-11-29T06:55:26.269126+00:00",
-  "duration_seconds": 139.8,
+  "timestamp": "2026-11-30T07:41:17.533914+00:00",
+  "duration_seconds": 139.67,
   "sources_total": 36,
   "sources_ok": 13,
   "sources_failed": 23,
@@ -9,7 +9,7 @@
   "filtered_out_invalid": 18,
   "deduplicated_count": 1210,
   "duplicates_removed": 859,
-  "alive_count": 551,
+  "alive_count": 549,
   "failed_sources": [
     {
       "id": 14,
@@ -22,13 +22,13 @@
       "error": "http_404"
     },
     {
-      "id": 16,
-      "tag": "Tau Tunnel 16",
+      "id": 21,
+      "tag": "Nu Backbone 21",
       "error": "http_404"
     },
     {
-      "id": 17,
-      "tag": "Tau Tunnel 17",
+      "id": 16,
+      "tag": "Tau Tunnel 16",
       "error": "http_404"
     },
     {
@@ -37,18 +37,18 @@
       "error": "http_404"
     },
     {
-      "id": 15,
-      "tag": "Nu Backbone 15",
-      "error": "http_404"
-    },
-    {
-      "id": 21,
-      "tag": "Nu Backbone 21",
+      "id": 17,
+      "tag": "Tau Tunnel 17",
       "error": "http_404"
     },
     {
       "id": 19,
       "tag": "Beta Cluster 19",
+      "error": "http_404"
+    },
+    {
+      "id": 15,
+      "tag": "Nu Backbone 15",
       "error": "http_404"
     },
     {
@@ -77,18 +77,8 @@
       "error": "http_404"
     },
     {
-      "id": 28,
-      "tag": "Eta Bundle 28",
-      "error": "http_404"
-    },
-    {
       "id": 27,
       "tag": "Nu Backbone 27",
-      "error": "http_404"
-    },
-    {
-      "id": 30,
-      "tag": "Beta Cluster 30",
       "error": "http_404"
     },
     {
@@ -97,13 +87,13 @@
       "error": "http_404"
     },
     {
-      "id": 32,
-      "tag": "Alpha Node 32",
+      "id": 28,
+      "tag": "Eta Bundle 28",
       "error": "http_404"
     },
     {
-      "id": 31,
-      "tag": "Rho Bridge 31",
+      "id": 30,
+      "tag": "Beta Cluster 30",
       "error": "http_404"
     },
     {
@@ -112,18 +102,28 @@
       "error": "http_404"
     },
     {
+      "id": 31,
+      "tag": "Rho Bridge 31",
+      "error": "http_404"
+    },
+    {
+      "id": 32,
+      "tag": "Alpha Node 32",
+      "error": "http_404"
+    },
+    {
       "id": 34,
       "tag": "Upsilon Edge 34",
       "error": "http_404"
     },
     {
-      "id": 35,
-      "tag": "Rho Bridge 35",
+      "id": 36,
+      "tag": "Xi Access 36",
       "error": "http_404"
     },
     {
-      "id": 36,
-      "tag": "Xi Access 36",
+      "id": 35,
+      "tag": "Rho Bridge 35",
       "error": "http_404"
     }
   ]

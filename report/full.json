@@ -1,19 +1,19 @@
 {
   "label": "full",
-  "timestamp": "2026-11-29T07:44:23.112058+00:00",
-  "duration_seconds": 2936.84,
+  "timestamp": "2026-11-30T08:29:45.741990+00:00",
+  "duration_seconds": 2908.2,
   "sources_total": 210,
-  "sources_ok": 187,
-  "sources_failed": 23,
-  "raw_count": 243009,
-  "filtered_out_invalid": 33418,
-  "deduplicated_count": 53186,
-  "duplicates_removed": 156405,
-  "alive_count": 30332,
+  "sources_ok": 186,
+  "sources_failed": 24,
+  "raw_count": 244363,
+  "filtered_out_invalid": 33567,
+  "deduplicated_count": 53222,
+  "duplicates_removed": 157574,
+  "alive_count": 30327,
   "failed_sources": [
     {
-      "id": 56,
-      "tag": "Xi Access 56",
+      "id": 52,
+      "tag": "Tau Tunnel 52",
       "error": "http_404"
     },
     {
@@ -37,13 +37,8 @@
       "error": "http_404"
     },
     {
-      "id": 59,
-      "tag": "Alpha Node 59",
-      "error": "http_404"
-    },
-    {
-      "id": 52,
-      "tag": "Tau Tunnel 52",
+      "id": 56,
+      "tag": "Xi Access 56",
       "error": "http_404"
     },
     {
@@ -52,23 +47,18 @@
       "error": "http_404"
     },
     {
-      "id": 55,
-      "tag": "Beta Cluster 55",
-      "error": "http_404"
-    },
-    {
       "id": 54,
       "tag": "Delta Group 54",
       "error": "http_404"
     },
     {
-      "id": 60,
-      "tag": "Delta Group 60",
+      "id": 59,
+      "tag": "Alpha Node 59",
       "error": "http_404"
     },
     {
-      "id": 62,
-      "tag": "Eta Bundle 62",
+      "id": 55,
+      "tag": "Beta Cluster 55",
       "error": "http_404"
     },
     {
@@ -77,8 +67,8 @@
       "error": "http_404"
     },
     {
-      "id": 66,
-      "tag": "Beta Cluster 66",
+      "id": 60,
+      "tag": "Delta Group 60",
       "error": "http_404"
     },
     {
@@ -92,13 +82,18 @@
       "error": "http_404"
     },
     {
-      "id": 69,
-      "tag": "Delta Group 69",
+      "id": 62,
+      "tag": "Eta Bundle 62",
       "error": "http_404"
     },
     {
       "id": 64,
       "tag": "Eta Bundle 64",
+      "error": "http_404"
+    },
+    {
+      "id": 66,
+      "tag": "Beta Cluster 66",
       "error": "http_404"
     },
     {
@@ -112,8 +107,18 @@
       "error": "http_404"
     },
     {
+      "id": 69,
+      "tag": "Delta Group 69",
+      "error": "http_404"
+    },
+    {
       "id": 70,
       "tag": "Upsilon Edge 70",
+      "error": "http_404"
+    },
+    {
+      "id": 72,
+      "tag": "Xi Access 72",
       "error": "http_404"
     },
     {
@@ -122,8 +127,8 @@
       "error": "http_404"
     },
     {
-      "id": 72,
-      "tag": "Xi Access 72",
+      "id": 110,
+      "tag": "Zeta Archive 110",
       "error": "http_404"
     }
   ]
