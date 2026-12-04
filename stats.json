@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-02T21:08:06.616566+00:00",
+  "last_updated": "2026-12-04T00:44:49.591870+00:00",
   "curated": {
     "total": 1210,
-    "alive": 545
+    "alive": 543
   },
   "full": {
-    "total": 54093,
-    "alive": 30774
+    "total": 54050,
+    "alive": 30242
   },
   "sources": {
     "total": 210,
-    "successful": 186,
-    "failed": 24
+    "successful": 184,
+    "failed": 26
   },
   "personal": {
     "irancell": {

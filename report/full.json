@@ -1,24 +1,19 @@
 {
   "label": "full",
-  "timestamp": "2026-12-02T22:01:35.015919+00:00",
-  "duration_seconds": 3085.91,
+  "timestamp": "2026-12-04T01:37:00.195774+00:00",
+  "duration_seconds": 2991.38,
   "sources_total": 210,
-  "sources_ok": 186,
-  "sources_failed": 24,
-  "raw_count": 257612,
-  "filtered_out_invalid": 36487,
-  "deduplicated_count": 54093,
-  "duplicates_removed": 167032,
-  "alive_count": 30774,
+  "sources_ok": 184,
+  "sources_failed": 26,
+  "raw_count": 251342,
+  "filtered_out_invalid": 36104,
+  "deduplicated_count": 54050,
+  "duplicates_removed": 161188,
+  "alive_count": 30242,
   "failed_sources": [
     {
       "id": 51,
       "tag": "Nu Backbone 51",
-      "error": "http_404"
-    },
-    {
-      "id": 50,
-      "tag": "Zeta Archive 50",
       "error": "http_404"
     },
     {
@@ -27,18 +22,13 @@
       "error": "http_404"
     },
     {
-      "id": 54,
-      "tag": "Delta Group 54",
-      "error": "http_404"
-    },
-    {
-      "id": 56,
-      "tag": "Xi Access 56",
-      "error": "http_404"
-    },
-    {
       "id": 58,
       "tag": "Xi Access 58",
+      "error": "http_404"
+    },
+    {
+      "id": 57,
+      "tag": "Nu Backbone 57",
       "error": "http_404"
     },
     {
@@ -52,8 +42,13 @@
       "error": "http_404"
     },
     {
-      "id": 57,
-      "tag": "Nu Backbone 57",
+      "id": 56,
+      "tag": "Xi Access 56",
+      "error": "http_404"
+    },
+    {
+      "id": 54,
+      "tag": "Delta Group 54",
       "error": "http_404"
     },
     {
@@ -62,23 +57,13 @@
       "error": "http_404"
     },
     {
-      "id": 61,
-      "tag": "Epsilon Set 61",
+      "id": 50,
+      "tag": "Zeta Archive 50",
       "error": "http_404"
     },
     {
       "id": 60,
       "tag": "Delta Group 60",
-      "error": "http_404"
-    },
-    {
-      "id": 64,
-      "tag": "Eta Bundle 64",
-      "error": "http_404"
-    },
-    {
-      "id": 65,
-      "tag": "Mu Uplink 65",
       "error": "http_404"
     },
     {
@@ -92,6 +77,21 @@
       "error": "http_404"
     },
     {
+      "id": 67,
+      "tag": "Rho Bridge 67",
+      "error": "http_404"
+    },
+    {
+      "id": 61,
+      "tag": "Epsilon Set 61",
+      "error": "http_404"
+    },
+    {
+      "id": 65,
+      "tag": "Mu Uplink 65",
+      "error": "http_404"
+    },
+    {
       "id": 62,
       "tag": "Eta Bundle 62",
       "error": "http_404"
@@ -102,8 +102,8 @@
       "error": "http_404"
     },
     {
-      "id": 67,
-      "tag": "Rho Bridge 67",
+      "id": 64,
+      "tag": "Eta Bundle 64",
       "error": "http_404"
     },
     {
@@ -117,13 +117,23 @@
       "error": "http_404"
     },
     {
+      "id": 71,
+      "tag": "Rho Bridge 71",
+      "error": "http_404"
+    },
+    {
       "id": 72,
       "tag": "Xi Access 72",
       "error": "http_404"
     },
     {
-      "id": 71,
-      "tag": "Rho Bridge 71",
+      "id": 94,
+      "tag": "Rho Bridge 94",
+      "error": "http_404"
+    },
+    {
+      "id": 105,
+      "tag": "Gamma Pool 105",
       "error": "http_404"
     },
     {
