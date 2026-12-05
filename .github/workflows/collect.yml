@@ -44,6 +44,10 @@ jobs:
         run: |
           git add -A
 
+      - name: Pull before push
+        run: |
+          git pull --rebase origin main || true
+
       - name: Commit & Push
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
