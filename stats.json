@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-05T08:32:49.441868+00:00",
+  "last_updated": "2026-12-05T19:34:54.544757+00:00",
   "curated": {
     "total": 1210,
-    "alive": 541
+    "alive": 543
   },
   "full": {
-    "total": 53387,
-    "alive": 29944
+    "total": 53305,
+    "alive": 29823
   },
   "sources": {
     "total": 210,
@@ -15,13 +15,13 @@
   },
   "personal": {
     "irancell": {
-      "total": 93
+      "total": 139
     },
     "mci": {
       "total": 0
     },
     "wifi": {
-      "total": 0
+      "total": 177
     }
   }
 }
