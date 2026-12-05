@@ -427,6 +427,24 @@ def rewrite_display_names(configs: list[str], label: str) -> list[str]:
                 no_country += 1
             
             encoded_name = urllib.parse.quote(display_name, safe='')
+            
+            if config.startswith("vmess://"):
+                try:
+                    body = config[8:]
+                    if "#" in body:
+                        body = body.split("#")[0]
+                    padding = "=" * (-len(body) % 4)
+                    decoded = base64.b64decode(body + padding).decode("utf-8")
+                    data = json.loads(decoded)
+                    data["ps"] = display_name
+                    new_body = base64.b64encode(
+                        json.dumps(data, ensure_ascii=False).encode("utf-8")
+                    ).decode("utf-8")
+                    rewritten.append(f"vmess://{new_body}#{encoded_name}")
+                    continue
+                except Exception:
+                    pass
+            
             if "#" in config:
                 new_config = config.split("#")[0] + "#" + encoded_name
             else:
