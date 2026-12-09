@@ -1,24 +1,19 @@
 {
   "label": "full",
-  "timestamp": "2026-12-08T11:30:08.067436+00:00",
-  "duration_seconds": 2958.15,
+  "timestamp": "2026-12-09T11:43:39.615309+00:00",
+  "duration_seconds": 3046.23,
   "sources_total": 210,
   "sources_ok": 186,
   "sources_failed": 24,
-  "raw_count": 253169,
-  "filtered_out_invalid": 38598,
-  "deduplicated_count": 54078,
-  "duplicates_removed": 160493,
-  "alive_count": 30346,
+  "raw_count": 252987,
+  "filtered_out_invalid": 38100,
+  "deduplicated_count": 54091,
+  "duplicates_removed": 160796,
+  "alive_count": 30507,
   "failed_sources": [
     {
       "id": 50,
       "tag": "Zeta Archive 50",
-      "error": "http_404"
-    },
-    {
-      "id": 53,
-      "tag": "Tau Tunnel 53",
       "error": "http_404"
     },
     {
@@ -32,8 +27,23 @@
       "error": "http_404"
     },
     {
+      "id": 59,
+      "tag": "Alpha Node 59",
+      "error": "http_404"
+    },
+    {
       "id": 57,
       "tag": "Nu Backbone 57",
+      "error": "http_404"
+    },
+    {
+      "id": 58,
+      "tag": "Xi Access 58",
+      "error": "http_404"
+    },
+    {
+      "id": 53,
+      "tag": "Tau Tunnel 53",
       "error": "http_404"
     },
     {
@@ -52,23 +62,13 @@
       "error": "http_404"
     },
     {
-      "id": 59,
-      "tag": "Alpha Node 59",
-      "error": "http_404"
-    },
-    {
-      "id": 58,
-      "tag": "Xi Access 58",
-      "error": "http_404"
-    },
-    {
-      "id": 62,
-      "tag": "Eta Bundle 62",
-      "error": "http_404"
-    },
-    {
       "id": 60,
       "tag": "Delta Group 60",
+      "error": "http_404"
+    },
+    {
+      "id": 61,
+      "tag": "Epsilon Set 61",
       "error": "http_404"
     },
     {
@@ -77,13 +77,13 @@
       "error": "http_404"
     },
     {
-      "id": 66,
-      "tag": "Beta Cluster 66",
+      "id": 62,
+      "tag": "Eta Bundle 62",
       "error": "http_404"
     },
     {
-      "id": 61,
-      "tag": "Epsilon Set 61",
+      "id": 64,
+      "tag": "Eta Bundle 64",
       "error": "http_404"
     },
     {
@@ -97,13 +97,8 @@
       "error": "http_404"
     },
     {
-      "id": 64,
-      "tag": "Eta Bundle 64",
-      "error": "http_404"
-    },
-    {
-      "id": 69,
-      "tag": "Delta Group 69",
+      "id": 66,
+      "tag": "Beta Cluster 66",
       "error": "http_404"
     },
     {
@@ -112,18 +107,23 @@
       "error": "http_404"
     },
     {
+      "id": 69,
+      "tag": "Delta Group 69",
+      "error": "http_404"
+    },
+    {
       "id": 70,
       "tag": "Upsilon Edge 70",
       "error": "http_404"
     },
     {
-      "id": 72,
-      "tag": "Xi Access 72",
+      "id": 71,
+      "tag": "Rho Bridge 71",
       "error": "http_404"
     },
     {
-      "id": 71,
-      "tag": "Rho Bridge 71",
+      "id": 72,
+      "tag": "Xi Access 72",
       "error": "http_404"
     },
     {
