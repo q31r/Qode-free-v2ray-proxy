@@ -1,7 +1,7 @@
 {
   "label": "curated",
-  "timestamp": "2026-12-09T10:52:53.382308+00:00",
-  "duration_seconds": 137.25,
+  "timestamp": "2026-12-10T14:04:54.868276+00:00",
+  "duration_seconds": 135.92,
   "sources_total": 36,
   "sources_ok": 13,
   "sources_failed": 23,
@@ -9,16 +9,16 @@
   "filtered_out_invalid": 18,
   "deduplicated_count": 1210,
   "duplicates_removed": 859,
-  "alive_count": 537,
+  "alive_count": 536,
   "failed_sources": [
     {
-      "id": 14,
-      "tag": "Zeta Archive 14",
+      "id": 17,
+      "tag": "Tau Tunnel 17",
       "error": "http_404"
     },
     {
-      "id": 21,
-      "tag": "Nu Backbone 21",
+      "id": 14,
+      "tag": "Zeta Archive 14",
       "error": "http_404"
     },
     {
@@ -27,23 +27,13 @@
       "error": "http_404"
     },
     {
-      "id": 20,
-      "tag": "Xi Access 20",
-      "error": "http_404"
-    },
-    {
-      "id": 17,
-      "tag": "Tau Tunnel 17",
-      "error": "http_404"
-    },
-    {
-      "id": 22,
-      "tag": "Xi Access 22",
-      "error": "http_404"
-    },
-    {
       "id": 16,
       "tag": "Tau Tunnel 16",
+      "error": "http_404"
+    },
+    {
+      "id": 20,
+      "tag": "Xi Access 20",
       "error": "http_404"
     },
     {
@@ -54,6 +44,16 @@
     {
       "id": 18,
       "tag": "Delta Group 18",
+      "error": "http_404"
+    },
+    {
+      "id": 22,
+      "tag": "Xi Access 22",
+      "error": "http_404"
+    },
+    {
+      "id": 21,
+      "tag": "Nu Backbone 21",
       "error": "http_404"
     },
     {
@@ -72,8 +72,8 @@
       "error": "http_404"
     },
     {
-      "id": 26,
-      "tag": "Eta Bundle 26",
+      "id": 28,
+      "tag": "Eta Bundle 28",
       "error": "http_404"
     },
     {
@@ -82,13 +82,18 @@
       "error": "http_404"
     },
     {
-      "id": 31,
-      "tag": "Rho Bridge 31",
+      "id": 33,
+      "tag": "Delta Group 33",
       "error": "http_404"
     },
     {
-      "id": 28,
-      "tag": "Eta Bundle 28",
+      "id": 26,
+      "tag": "Eta Bundle 26",
+      "error": "http_404"
+    },
+    {
+      "id": 32,
+      "tag": "Alpha Node 32",
       "error": "http_404"
     },
     {
@@ -102,13 +107,8 @@
       "error": "http_404"
     },
     {
-      "id": 32,
-      "tag": "Alpha Node 32",
-      "error": "http_404"
-    },
-    {
-      "id": 33,
-      "tag": "Delta Group 33",
+      "id": 31,
+      "tag": "Rho Bridge 31",
       "error": "http_404"
     },
     {
