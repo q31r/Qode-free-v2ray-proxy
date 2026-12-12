@@ -1,15 +1,15 @@
 {
   "label": "full",
-  "timestamp": "2026-12-11T15:33:11.979792+00:00",
-  "duration_seconds": 3146.82,
+  "timestamp": "2026-12-12T15:22:11.971172+00:00",
+  "duration_seconds": 3117.72,
   "sources_total": 210,
   "sources_ok": 186,
   "sources_failed": 24,
-  "raw_count": 247396,
-  "filtered_out_invalid": 35803,
-  "deduplicated_count": 53844,
-  "duplicates_removed": 157749,
-  "alive_count": 30326,
+  "raw_count": 244765,
+  "filtered_out_invalid": 35266,
+  "deduplicated_count": 53800,
+  "duplicates_removed": 155699,
+  "alive_count": 30377,
   "failed_sources": [
     {
       "id": 51,
@@ -17,13 +17,8 @@
       "error": "http_404"
     },
     {
-      "id": 53,
-      "tag": "Tau Tunnel 53",
-      "error": "http_404"
-    },
-    {
-      "id": 55,
-      "tag": "Beta Cluster 55",
+      "id": 57,
+      "tag": "Nu Backbone 57",
       "error": "http_404"
     },
     {
@@ -37,8 +32,8 @@
       "error": "http_404"
     },
     {
-      "id": 50,
-      "tag": "Zeta Archive 50",
+      "id": 55,
+      "tag": "Beta Cluster 55",
       "error": "http_404"
     },
     {
@@ -52,13 +47,23 @@
       "error": "http_404"
     },
     {
-      "id": 57,
-      "tag": "Nu Backbone 57",
+      "id": 50,
+      "tag": "Zeta Archive 50",
+      "error": "http_404"
+    },
+    {
+      "id": 53,
+      "tag": "Tau Tunnel 53",
       "error": "http_404"
     },
     {
       "id": 59,
       "tag": "Alpha Node 59",
+      "error": "http_404"
+    },
+    {
+      "id": 60,
+      "tag": "Delta Group 60",
       "error": "http_404"
     },
     {
@@ -72,16 +77,6 @@
       "error": "http_404"
     },
     {
-      "id": 60,
-      "tag": "Delta Group 60",
-      "error": "http_404"
-    },
-    {
-      "id": 64,
-      "tag": "Eta Bundle 64",
-      "error": "http_404"
-    },
-    {
       "id": 61,
       "tag": "Epsilon Set 61",
       "error": "http_404"
@@ -89,6 +84,11 @@
     {
       "id": 66,
       "tag": "Beta Cluster 66",
+      "error": "http_404"
+    },
+    {
+      "id": 64,
+      "tag": "Eta Bundle 64",
       "error": "http_404"
     },
     {
@@ -117,13 +117,13 @@
       "error": "http_404"
     },
     {
-      "id": 72,
-      "tag": "Xi Access 72",
+      "id": 71,
+      "tag": "Rho Bridge 71",
       "error": "http_404"
     },
     {
-      "id": 71,
-      "tag": "Rho Bridge 71",
+      "id": 72,
+      "tag": "Xi Access 72",
       "error": "http_404"
     },
     {
