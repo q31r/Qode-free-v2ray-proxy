@@ -1,39 +1,19 @@
 {
   "label": "full",
-  "timestamp": "2026-12-24T06:28:42.491648+00:00",
-  "duration_seconds": 2648.37,
+  "timestamp": "2026-12-25T06:17:35.895372+00:00",
+  "duration_seconds": 2625.96,
   "sources_total": 210,
-  "sources_ok": 183,
-  "sources_failed": 27,
-  "raw_count": 272495,
-  "filtered_out_invalid": 36685,
-  "deduplicated_count": 51441,
-  "duplicates_removed": 184369,
-  "alive_count": 30751,
+  "sources_ok": 182,
+  "sources_failed": 28,
+  "raw_count": 263362,
+  "filtered_out_invalid": 34940,
+  "deduplicated_count": 51548,
+  "duplicates_removed": 176874,
+  "alive_count": 31212,
   "failed_sources": [
     {
       "id": 50,
       "tag": "Zeta Archive 50",
-      "error": "http_404"
-    },
-    {
-      "id": 53,
-      "tag": "Tau Tunnel 53",
-      "error": "http_404"
-    },
-    {
-      "id": 54,
-      "tag": "Delta Group 54",
-      "error": "http_404"
-    },
-    {
-      "id": 57,
-      "tag": "Nu Backbone 57",
-      "error": "http_404"
-    },
-    {
-      "id": 51,
-      "tag": "Nu Backbone 51",
       "error": "http_404"
     },
     {
@@ -42,13 +22,28 @@
       "error": "http_404"
     },
     {
-      "id": 52,
-      "tag": "Tau Tunnel 52",
+      "id": 57,
+      "tag": "Nu Backbone 57",
       "error": "http_404"
     },
     {
-      "id": 59,
-      "tag": "Alpha Node 59",
+      "id": 54,
+      "tag": "Delta Group 54",
+      "error": "http_404"
+    },
+    {
+      "id": 53,
+      "tag": "Tau Tunnel 53",
+      "error": "http_404"
+    },
+    {
+      "id": 51,
+      "tag": "Nu Backbone 51",
+      "error": "http_404"
+    },
+    {
+      "id": 52,
+      "tag": "Tau Tunnel 52",
       "error": "http_404"
     },
     {
@@ -62,8 +57,8 @@
       "error": "http_404"
     },
     {
-      "id": 60,
-      "tag": "Delta Group 60",
+      "id": 59,
+      "tag": "Alpha Node 59",
       "error": "http_404"
     },
     {
@@ -72,13 +67,8 @@
       "error": "http_404"
     },
     {
-      "id": 64,
-      "tag": "Eta Bundle 64",
-      "error": "http_404"
-    },
-    {
-      "id": 63,
-      "tag": "Nu Backbone 63",
+      "id": 60,
+      "tag": "Delta Group 60",
       "error": "http_404"
     },
     {
@@ -87,18 +77,18 @@
       "error": "http_404"
     },
     {
+      "id": 63,
+      "tag": "Nu Backbone 63",
+      "error": "http_404"
+    },
+    {
       "id": 65,
       "tag": "Mu Uplink 65",
       "error": "http_404"
     },
     {
-      "id": 67,
-      "tag": "Rho Bridge 67",
-      "error": "http_404"
-    },
-    {
-      "id": 68,
-      "tag": "Alpha Node 68",
+      "id": 64,
+      "tag": "Eta Bundle 64",
       "error": "http_404"
     },
     {
@@ -112,8 +102,13 @@
       "error": "http_404"
     },
     {
-      "id": 72,
-      "tag": "Xi Access 72",
+      "id": 67,
+      "tag": "Rho Bridge 67",
+      "error": "http_404"
+    },
+    {
+      "id": 68,
+      "tag": "Alpha Node 68",
       "error": "http_404"
     },
     {
@@ -127,6 +122,11 @@
       "error": "http_404"
     },
     {
+      "id": 72,
+      "tag": "Xi Access 72",
+      "error": "http_404"
+    },
+    {
       "id": 94,
       "tag": "Rho Bridge 94",
       "error": "http_404"
@@ -134,6 +134,11 @@
     {
       "id": 105,
       "tag": "Gamma Pool 105",
+      "error": "http_404"
+    },
+    {
+      "id": 110,
+      "tag": "Zeta Archive 110",
       "error": "http_404"
     },
     {
