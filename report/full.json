@@ -1,15 +1,15 @@
 {
   "label": "full",
-  "timestamp": "2026-12-25T06:17:35.895372+00:00",
-  "duration_seconds": 2625.96,
+  "timestamp": "2026-12-26T06:14:30.814698+00:00",
+  "duration_seconds": 2645.43,
   "sources_total": 210,
   "sources_ok": 182,
   "sources_failed": 28,
-  "raw_count": 263362,
-  "filtered_out_invalid": 34940,
-  "deduplicated_count": 51548,
-  "duplicates_removed": 176874,
-  "alive_count": 31212,
+  "raw_count": 250846,
+  "filtered_out_invalid": 35390,
+  "deduplicated_count": 51443,
+  "duplicates_removed": 164013,
+  "alive_count": 31097,
   "failed_sources": [
     {
       "id": 50,
@@ -17,28 +17,13 @@
       "error": "http_404"
     },
     {
-      "id": 56,
-      "tag": "Xi Access 56",
-      "error": "http_404"
-    },
-    {
-      "id": 57,
-      "tag": "Nu Backbone 57",
-      "error": "http_404"
-    },
-    {
-      "id": 54,
-      "tag": "Delta Group 54",
-      "error": "http_404"
-    },
-    {
-      "id": 53,
-      "tag": "Tau Tunnel 53",
-      "error": "http_404"
-    },
-    {
       "id": 51,
       "tag": "Nu Backbone 51",
+      "error": "http_404"
+    },
+    {
+      "id": 56,
+      "tag": "Xi Access 56",
       "error": "http_404"
     },
     {
@@ -52,8 +37,23 @@
       "error": "http_404"
     },
     {
+      "id": 53,
+      "tag": "Tau Tunnel 53",
+      "error": "http_404"
+    },
+    {
+      "id": 57,
+      "tag": "Nu Backbone 57",
+      "error": "http_404"
+    },
+    {
       "id": 58,
       "tag": "Xi Access 58",
+      "error": "http_404"
+    },
+    {
+      "id": 54,
+      "tag": "Delta Group 54",
       "error": "http_404"
     },
     {
@@ -77,13 +77,13 @@
       "error": "http_404"
     },
     {
-      "id": 63,
-      "tag": "Nu Backbone 63",
+      "id": 68,
+      "tag": "Alpha Node 68",
       "error": "http_404"
     },
     {
-      "id": 65,
-      "tag": "Mu Uplink 65",
+      "id": 63,
+      "tag": "Nu Backbone 63",
       "error": "http_404"
     },
     {
@@ -92,8 +92,8 @@
       "error": "http_404"
     },
     {
-      "id": 69,
-      "tag": "Delta Group 69",
+      "id": 67,
+      "tag": "Rho Bridge 67",
       "error": "http_404"
     },
     {
@@ -102,13 +102,13 @@
       "error": "http_404"
     },
     {
-      "id": 67,
-      "tag": "Rho Bridge 67",
+      "id": 65,
+      "tag": "Mu Uplink 65",
       "error": "http_404"
     },
     {
-      "id": 68,
-      "tag": "Alpha Node 68",
+      "id": 69,
+      "tag": "Delta Group 69",
       "error": "http_404"
     },
     {
